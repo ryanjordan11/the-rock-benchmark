@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bold 3D White Digital Clock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       color-scheme: dark;
@@ -176,25 +179,39 @@
     button:hover, button.active { color: var(--white); border-color: var(--blue); }
     button:active { transform: translateY(3px); box-shadow: 0 1px 0 #05040d; }
     @media (max-width: 600px) {
-      body { padding: 12px; }
+       body { padding: 12px; }
       .clock-shell { transform: none; padding: 24px 12px 28px; }
       .display { gap: 4px; padding: 18px 7px; }
       .brand { letter-spacing: .25em; }
       .clock-shell::after { display: none; }
     }
     @media (prefers-reduced-motion: reduce) { .clock-shell { transform: none; } }
-    .topnav { position: fixed; top: 0; left: 0; right: 0; z-index: 20; display: flex; gap: 6px; padding: 10px 20px; background: rgba(3,3,11,.88); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(151,125,255,.45); }
+     .topnav { display:none }
     .topnav a { color: var(--muted); text-decoration: none; font-size: 11px; letter-spacing: .25em; text-transform: uppercase; padding: 6px 10px; border-radius: 4px; border: 1px solid transparent; }
     .topnav a:hover, .topnav a.active { color: var(--white); border-color: rgba(56,189,248,.4); }
     body { padding-top: 52px; }
-  </style>
+   </style>
+   <style>
+     /* Shared homepage header contract. */
+     header{position:sticky!important;top:0!important;z-index:2!important;width:100%!important;height:72px!important;margin:0!important;padding:0!important;border-bottom:1px solid #2a2a32!important;background:rgba(8,8,10,.9)!important;backdrop-filter:blur(20px)!important}
+     .header-inner{width:100%!important;max-width:1440px!important;height:72px!important;margin:0 auto!important;padding:0 32px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important}
+     nav{display:flex!important;gap:5px!important;align-items:center!important;flex-wrap:wrap!important;justify-content:flex-end!important}
+     nav a{padding:7px 10px!important;border:1px solid transparent!important;border-radius:6px!important;color:#9f9fa8!important;text-decoration:none!important;font:700 10px JetBrains Mono,monospace!important;letter-spacing:.14em!important;text-transform:uppercase!important}
+     nav a:hover,nav a.active{border-color:#c8ff00!important;color:#f4f4f5!important}
+     :root{--bg:#08080a;--white:#f4f4f5;--blue:#c8ff00;--purple:#9f9fa8;--text:#f4f4f5;--muted:#9f9fa8}
+     body{padding-top:0;background:var(--bg);font-family:'JetBrains Mono',monospace}
+     .topnav{display:none}.app-header{position:sticky;top:0;z-index:2;width:100%;border-bottom:1px solid #2a2a32;background:rgba(8,8,10,.9);backdrop-filter:blur(20px)}.app-header-inner{max-width:1440px;height:72px;margin:auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}.app-title{font:800 16px/.95 Syne,system-ui,sans-serif;text-transform:uppercase;letter-spacing:-.03em}.app-subtitle{margin-top:4px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#9f9fa8}.app-nav{display:flex;gap:5px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.app-nav a{padding:7px 10px;border:1px solid transparent;border-radius:6px;color:#9f9fa8;text-decoration:none;font:700 10px JetBrains Mono,monospace;letter-spacing:.14em;text-transform:uppercase}.app-nav a:hover,.app-nav a.active{border-color:#c8ff00;color:#f4f4f5}
+     .clock-shell{border:1px solid #2a2a32;border-radius:16px;background:#111114;box-shadow:0 24px 70px rgba(0,0,0,.5),inset 0 1px rgba(255,255,255,.04);transform:none}
+     .clock-shell:before{border-color:rgba(200,255,0,.16)}.brand{color:#c8ff00;text-shadow:none}.display{border-color:#2a2a32;background:#08080a;box-shadow:inset 0 5px 4px rgba(0,0,0,.8),0 0 26px rgba(200,255,0,.08)}
+     button{border-color:#2a2a32;background:#18181c;color:#9f9fa8;box-shadow:none}button:hover,button.active{color:#08080a;border-color:#c8ff00;background:#c8ff00}
+   </style>
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-  <nav class="topnav"><a href="index.html">Home</a><a href="clock.html" class="active">Clock</a><a href="notepad.html">Notes</a><a href="deterministic-tool.html">Verifier</a><a href="results.html">Results</a></nav>
+  <header><div class="header-inner"><div class="brand"><div><div class="title">The Rock Benchmark</div><div class="subtitle">Dashboard • Tools • Evidence</div></div></div><nav><a href="index.html">Home</a><a href="clock.html" class="active">Clock</a><a href="notepad.html">Notes</a><a href="deterministic-tool.html">Verifier</a><a href="results.html">Results</a></nav></div></header>
   <div class="scene">
     <main class="clock-shell" aria-label="Bold 3D white digital clock">
       <p class="brand">SYS // 3D DIGITAL CLOCK</p>
