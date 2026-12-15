@@ -72,5 +72,6 @@ Same SHA-256 throughout.
 
 <img width="1512" height="982" alt="Screenshot 2026-12-15 at 2 26 36 PM" src="https://github.com/user-attachments/assets/86fc29d8-6f54-486b-b13c-77980b93c2b7" />
 
+<img width="1512" height="982" alt="Screenshot 2026-12-15 at 2 32 12 PM" src="https://github.com/user-attachments/assets/5b31da93-8370-4345-b5b6-fda3d6c32c56" />
 
 
