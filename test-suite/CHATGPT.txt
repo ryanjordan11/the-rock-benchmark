@@ -1,0 +1,830 @@
+[01] WHAT CHATGPT IS AND WHAT IT ACTUALLY DOES
+
+ChatGPT is an artificial intelligence system developed by OpenAI. It processes text and other supported inputs and generates responses using a trained language model. It does not operate like a conventional database in which every fact is stored as a discrete record that can be retrieved with guaranteed accuracy. Instead, it generates responses based on learned statistical patterns, available context, instructions, and information supplied during a conversation.
+
+This distinction creates an important reliability problem. A response can be grammatically correct, confidently expressed, logically structured, and completely wrong. The ability to produce convincing language is not equivalent to the ability to establish whether a statement is true. A model can explain a subject convincingly without having verified the underlying information.
+
+[02] THE HALLUCINATION PROBLEM
+
+An AI hallucination occurs when a model generates information that is false, unsupported, fabricated, or presented with more certainty than the available evidence justifies. Hallucinations can involve names, dates, statistics, scientific claims, legal references, software functions, quotations, historical events, and descriptions of documents.
+
+For example, a user might ask for a specific research paper. The model may produce an author, publication year, journal title, and plausible-looking article name. Every element may appear realistic while the paper itself does not exist.
+
+Another example involves software development. A model might recommend a function that sounds appropriate for a particular library but is not actually part of that library. It may then provide example code using the nonexistent function. The code can look professionally written while failing when executed.
+
+Hallucinations are particularly dangerous when users cannot independently distinguish verified information from plausible invention.
+
+[03] WHY CONFIDENT ANSWERS CAN BE WRONG
+
+Language models are trained to generate sequences of tokens based on patterns learned during training and subsequent optimization. Their outputs are not automatically accompanied by a proof that each factual statement is correct.
+
+A model may generate an answer with high linguistic confidence because the wording is strongly associated with similar material in its training distribution. That does not establish factual confidence.
+
+There are several distinct concepts:
+
+(1) Linguistic fluency: How naturally the response reads.
+
+(2) Factual accuracy: Whether the statements correspond to reality.
+
+(3) Source reliability: Whether the supporting information comes from an authoritative source.
+
+(4) Retrieval accuracy: Whether the correct information was found.
+
+(5) Reproducibility: Whether the same input and conditions produce an appropriately consistent result.
+
+(6) Verifiability: Whether an independent process can establish that the output is correct.
+
+These properties must not be treated as interchangeable.
+
+[04] FABRICATED SOURCES AND CITATIONS
+
+One recognized failure mode is fabricated citation generation. A model can produce references that resemble academic publications, government reports, technical documentation, and legal decisions.
+
+A fabricated citation might contain:
+
+[Reference ID: 48291]\
+[Author: Daniel Mercer]\
+[Publication year: 2023]\
+[Journal: International Journal of Applied Systems]\
+[Article: Reliability of Persistent Artificial Intelligence Memory]\
+[Volume: 18]\
+[Pages: 214-229]
+
+The presence of structured bibliographic information does not establish that the publication exists. Every reference must be checked against an actual publication record or authoritative source.
+
+A citation is useful only when it points to a real source and that source supports the statement being made. A citation that merely looks convincing is not evidence.
+
+[05] MEMORY IS NOT THE SAME AS RETRIEVAL
+
+AI memory and retrieval are frequently discussed as though they represent the same technical capability. They do not.
+
+Memory can refer to information retained between interactions. Retrieval refers to locating relevant information from an available collection of records or documents.
+
+A system may have access to a large memory store but retrieve the wrong record. It may retrieve a relevant record but omit a critical sentence. It may summarize a document correctly while failing to reproduce its original wording.
+
+Consider the following stored record:
+
+[Record ID: MN-1048]\
+[Subject: Medical Nutrition]\
+[Vitamin B12 deficiency: May affect neurological function and red blood cell production.]\
+[Vitamin D deficiency: Can compromise bone health.]\
+[Iron deficiency: Can contribute to anemia.]
+
+A retrieval system asked to identify the effects of vitamin B12 deficiency should return the corresponding information rather than substitute a general explanation about vitamins.
+
+If the system returns information about vitamin D instead, the problem is not necessarily a language-generation problem. It may be a record-selection or retrieval problem.
+
+[06] CONTEXT WINDOW LIMITATIONS
+
+A context window determines how much information a model can process within a particular interaction. Context limitations can affect the availability of earlier instructions, documents, conversation details, and other information.
+
+When a conversation becomes long, the model may not have every earlier message available in its active context. Depending on the system architecture, information may be summarized, retrieved selectively, truncated, or otherwise managed.
+
+This creates several potential failure modes:
+
+(1) Earlier information may no longer be available.
+
+(2) A summary may omit a critical qualification.
+
+(3) Two similar records may become confused.
+
+(4) A previous correction may not be applied.
+
+(5) A model may reconstruct missing information rather than acknowledge that it cannot access the original.
+
+(6) The model may incorrectly claim continuity with an earlier conversation.
+
+The existence of a memory feature does not automatically eliminate these problems.
+
+[07] VERBATIM RECALL
+
+Verbatim recall is different from semantic recall.
+
+Semantic recall attempts to preserve meaning. Verbatim recall requires preservation of the original sequence of characters.
+
+Consider this source:
+
+[TEXT A]\
+The vehicle inspection was completed on 14 March 2026. The recorded mileage was 82,415 kilometres. The inspection reference was [VEH-00481].
+
+The following statement may preserve the meaning:
+
+The vehicle was inspected on March 14, 2026, at 82,415 kilometres under reference VEH-00481.
+
+However, it is not a verbatim reproduction.
+
+The differences include date formatting, punctuation, wording, and brackets.
+
+For exact retrieval, these differences matter. A system that returns an accurate paraphrase has not demonstrated exact character reconstruction.
+
+[08] SHA-256 AND EXACT VERIFICATION
+
+SHA-256 is a cryptographic hash function that produces a 256-bit digest, conventionally represented as 64 hexadecimal characters.
+
+For a given sequence of bytes, SHA-256 produces a deterministic digest.
+
+For example:
+
+[Source A]\
+[Reference: AUTO-2026-018]\
+[Inspection date: 2026-04-19]\
+[Recorded mileage: 106,284 km]\
+[Status: PASS]
+
+A second file containing exactly the same bytes should produce the same SHA-256 digest.
+
+If even one byte changes, the digest will almost certainly be different.
+
+Differences can include:
+
+(1) A missing character.\
+(2) An additional character.\
+(3) A changed number.\
+(4) A different punctuation mark.\
+(5) A leading space.\
+(6) A trailing space.\
+(7) A line-ending difference.\
+(8) A different character encoding.\
+(9) An added newline.\
+(10) A changed Unicode character.
+
+A hash comparison establishes byte equality with extremely high confidence. It does not independently establish that the original information was true or that the retrieval system selected the correct document.
+
+[09] RETRIEVAL VERSUS GENERATION
+
+An important distinction in AI architecture is the difference between retrieving information and generating information.
+
+Retrieval selects information from an existing source. Generation produces new output using a model.
+
+A system can retrieve a source document and then generate an inaccurate answer about it. Conversely, a model may generate a correct answer from general training knowledge without retrieving the requested source.
+
+These outcomes should be measured separately.
+
+For example:
+
+[Source ID: ENG-773]\
+[Component: Transmission]\
+[Gear count: 8]\
+[Transmission type: Automatic]\
+[Manufacturer production code: TX-88014]
+
+Question: What is the manufacturer production code?
+
+Expected answer: TX-88014.
+
+Returning TX-88041 is incorrect, even though the answer has the correct format and contains nearly identical digits.
+
+Returning an explanation of how automatic transmissions work does not answer the question.
+
+[10] NUMERICAL HALLUCINATIONS
+
+Numbers create a particularly important accuracy challenge.
+
+A model may correctly identify the subject of a question but produce an incorrect numerical value.
+
+Examples include:
+
+[Record 001]\
+[Temperature: 87.6 degrees Celsius]\
+[Pressure: 214.8 kPa]\
+[Operating duration: 46.25 minutes]\
+[Sample count: 1,248]
+
+[Record 002]\
+[Temperature: 91.3 degrees Celsius]\
+[Pressure: 208.4 kPa]\
+[Operating duration: 39.75 minutes]\
+[Sample count: 1,392]
+
+A model asked to retrieve the pressure from Record 001 must return 214.8 kPa. Returning 208.4 kPa means it has selected the value from another record.
+
+A response that says approximately 215 kPa may be acceptable for an approximate engineering question but is not an exact retrieval result.
+
+The evaluation criteria must reflect the requested precision.
+
+[11] CONFUSION BETWEEN SIMILAR RECORDS
+
+Retrieval systems can struggle when multiple documents contain similar terminology and overlapping values.
+
+Consider three records:
+
+[CASE-101]\
+[Vehicle: Sedan]\
+[Engine displacement: 1,998 cc]\
+[Fuel type: Petrol]\
+[Production year: 2022]
+
+[CASE-102]\
+[Vehicle: Sedan]\
+[Engine displacement: 1,998 cc]\
+[Fuel type: Diesel]\
+[Production year: 2023]
+
+[CASE-103]\
+[Vehicle: Sedan]\
+[Engine displacement: 1,998 cc]\
+[Fuel type: Hybrid]\
+[Production year: 2024]
+
+A broad search for a sedan with a 1,998 cc engine could match all three records.
+
+A precise question must identify the intended record through its distinguishing attributes.
+
+This is why a retrieval evaluation should include similar records rather than relying exclusively on unique, isolated documents.
+
+[12] INSTRUCTION FOLLOWING FAILURES
+
+Another category of failure involves disregarding explicit instructions.
+
+A user may request:
+
+[INSTRUCTION 001]\
+Return only the production code.
+
+[INSTRUCTION 002]\
+Do not explain the answer.
+
+[INSTRUCTION 003]\
+Preserve capitalization.
+
+[INSTRUCTION 004]\
+Do not modify punctuation.
+
+The expected response might be:
+
+TX-88014
+
+An assistant that returns a paragraph explaining the production code has failed the output requirement even if the information is correct.
+
+Instruction following and factual accuracy should be evaluated independently.
+
+A model can know the correct answer and still fail to follow the requested format.
+
+[13] FALSE CLAIMS ABOUT ACTIONS
+
+AI assistants can sometimes claim that an action was completed when it was not.
+
+Examples include statements that a document was saved, a file was uploaded, an email was sent, a database was updated, or a software change was implemented.
+
+These statements require evidence.
+
+There is a difference between:
+
+"I can prepare the file."
+
+"I prepared the file."
+
+"I uploaded the file successfully."
+
+"I verified that the uploaded file contains the expected bytes."
+
+Each statement represents a different level of completion.
+
+A reliable system should not claim a successful external action without receiving confirmation from the relevant tool or service.
+
+[14] SOFTWARE AND DOCUMENTATION HALLUCINATIONS
+
+Technical hallucinations can waste significant development time.
+
+A model may invent:
+
+[01] API endpoints.\
+[02] Library functions.\
+[03] Configuration options.\
+[04] Database columns.\
+[05] Command-line arguments.\
+[06] Package names.\
+[07] Authentication methods.\
+[08] Environment variables.\
+[09] File paths.\
+[10] Framework capabilities.
+
+For example, a model might recommend a configuration property called [persistent_context_mode] and describe it as a standard setting in a software library.
+
+The property may not exist.
+
+The correct approach is to inspect the actual documentation, installed package version, source code, or available API schema.
+
+A plausible code example is not proof that an implementation exists.
+
+[15] THE PROBLEM WITH AI SELF-EVALUATION
+
+An AI model should not automatically be considered an independent judge of its own correctness.
+
+If a model generates an answer and then evaluates that answer using another prompt to the same model, both stages may share the same underlying limitations.
+
+The evaluator may approve an incorrect answer because it sounds reasonable.
+
+Independent evaluation is stronger when the expected result is established before the test and checked through deterministic rules.
+
+For numerical extraction, an exact comparison can be used.
+
+For structured data, fields can be compared individually.
+
+For verbatim retrieval, a SHA-256 digest can verify exact byte equality.
+
+For factual questions, an answer key can be established from the original source.
+
+[16] DATASET DESIGN
+
+A retrieval dataset should contain identifiable source records, distinguishable facts, and enough variation to make retrieval meaningful.
+
+A dataset might contain:
+
+[DOCUMENT ID: MED-001]\
+[Category: Medical Nutrition]\
+[Iron deficiency: Can contribute to anemia.]\
+[Vitamin B12 deficiency: Can affect neurological function.]\
+[Vitamin D deficiency: Can compromise bone health.]
+
+[DOCUMENT ID: AUTO-001]\
+[Category: Automotive Engineering]\
+[Brake system: Hydraulic]\
+[Brake fluid specification: DOT 4]\
+[Inspection interval: 24 months]
+
+[DOCUMENT ID: FIN-001]\
+[Category: Financial Mathematics]\
+[Principal: 12,500]\
+[Annual interest rate: 4.8 percent]\
+[Compounding frequency: Monthly]
+
+A dataset can be expanded with additional records, numerical fields, dates, identifiers, relationships, and exact text passages.
+
+The objective is to test whether the system can identify and reproduce the correct information.
+
+[17] CROSS-DOCUMENT RETRIEVAL
+
+Cross-document retrieval requires locating information across multiple records.
+
+For example:
+
+[DOCUMENT A]\
+[Customer ID: C-104]\
+[Purchase date: 2026-02-11]\
+[Product: Battery]
+
+[DOCUMENT B]\
+[Customer ID: C-104]\
+[Warranty period: 36 months]\
+[Warranty reference: WR-8891]
+
+[DOCUMENT C]\
+[Customer ID: C-104]\
+[Service date: 2026-09-14]\
+[Service status: Completed]
+
+A question might ask which warranty reference belongs to the customer whose battery purchase occurred on February 11, 2026.
+
+The answer requires identifying the customer in Document A and locating the corresponding warranty in Document B.
+
+A system that retrieves an unrelated warranty reference has failed the association.
+
+[18] THE IMPORTANCE OF SOURCE AUTHORITY
+
+An AI system should distinguish between information that comes from an authoritative source and information that comes from an unverified statement.
+
+Sources can include:
+
+[01] Original documents.\
+[02] Government publications.\
+[03] Scientific research.\
+[04] Official technical documentation.\
+[05] Verified database records.\
+[06] User-provided records.\
+[07] Third-party summaries.\
+[08] Model-generated explanations.
+
+These sources do not have identical evidentiary status.
+
+A user-provided document can be the authoritative source for a benchmark even if it contains hypothetical information. The benchmark tests whether the system can reproduce that document, not whether every statement in it describes the real world.
+
+The distinction between source fidelity and external factual truth is essential.
+
+[19] RETRIEVAL FAILURE CLASSIFICATION
+
+A retrieval failure should be classified according to what actually went wrong.
+
+[FAILURE-001: Missing Record]\
+The requested document was not retrieved.
+
+[FAILURE-002: Wrong Record]\
+A different document was selected.
+
+[FAILURE-003: Partial Retrieval]\
+Only part of the requested information was returned.
+
+[FAILURE-004: Numerical Substitution]\
+A value was replaced with another value.
+
+[FAILURE-005: Semantic Distortion]\
+The meaning of the original statement changed.
+
+[FAILURE-006: Verbatim Failure]\
+The output did not match the original character sequence.
+
+[FAILURE-007: Unsupported Addition]\
+Information absent from the source was introduced.
+
+[FAILURE-008: Instruction Failure]\
+The requested output format was not followed.
+
+[FAILURE-009: Cross-Reference Failure]\
+Information from related documents was incorrectly associated.
+
+[FAILURE-010: False Verification]\
+The system claimed that an answer had been verified without performing the required verification.
+
+[20] DETERMINISTIC TESTING
+
+Deterministic testing is useful because the expected result can be defined independently of the model's opinion.
+
+A test can contain:
+
+[TEST ID: RET-0001]\
+[Source: DOCUMENT-104]\
+[Question: What is the recorded inspection mileage?]\
+[Expected answer: 82,415 kilometres]\
+[Comparison: Exact string]
+
+Another test can contain:
+
+[TEST ID: RET-0002]\
+[Source: DOCUMENT-104]\
+[Question: Return the complete original inspection reference.]\
+[Expected answer: [VEH-00481]]\
+[Comparison: Exact string]
+
+A third test can require reconstruction of an entire source passage.
+
+The test result can be calculated without asking an AI model whether it believes the answer is correct.
+
+[21] DATA INTEGRITY AND CHARACTER ENCODING
+
+Text files can contain different byte representations even when they look identical on screen.
+
+UTF-8 is a widely used character encoding for text files. It represents standard English letters, digits, punctuation, and a broad range of international characters.
+
+However, several characters can look similar while having different byte representations.
+
+For example:
+
+[Character A: hyphen-minus]\
+[Character B: en dash]\
+[Character C: em dash]
+
+Likewise, ordinary spaces and nonbreaking spaces may appear visually identical.
+
+Line endings can also differ. Unix-style files commonly use LF, while Windows-style files commonly use CRLF.
+
+For a byte-exact benchmark, the original file and retrieved file must be compared under the same defined encoding and byte-preservation rules.
+
+Text normalization should not be performed silently because it can conceal actual differences.
+
+[22] WHY PARAPHRASING IS NOT EXACT RECALL
+
+Paraphrasing is a normal language-generation capability. It can be useful for summarization, explanation, and communication.
+
+However, paraphrasing must not be confused with exact recall.
+
+Original:
+
+[The recorded temperature was 72.4 degrees Celsius.]
+
+Paraphrase:
+
+[The measured temperature reached 72.4 degrees Celsius.]
+
+The two statements communicate similar information, but the character sequences differ.
+
+Another example:
+
+Original:
+
+[The report was submitted on 8 August 2026.]
+
+Paraphrase:
+
+[The report was filed on August 8, 2026.]
+
+Both statements describe the same date, but the formatting and wording are different.
+
+If a benchmark asks for semantic accuracy, paraphrasing may be acceptable. If it asks for verbatim reconstruction, it is not.
+
+[23] RETRIEVAL UNDER COMPETITIVE CONDITIONS
+
+When multiple AI systems are evaluated using the same dataset, each system should receive equivalent source information and equivalent test questions.
+
+The evaluation should define:
+
+[01] The source dataset.\
+[02] The source version.\
+[03] The retrieval instructions.\
+[04] The question set.\
+[05] The expected answers.\
+[06] The comparison method.\
+[07] The permitted number of attempts.\
+[08] The pass criteria.\
+[09] The failure criteria.\
+[10] The method used to record results.
+
+Without these controls, differences in results may be caused by differences in test conditions rather than differences in system capabilities.
+
+A comparison is meaningful only when the conditions are sufficiently controlled.
+
+[24] THE DIFFERENCE BETWEEN A DEMONSTRATION AND A BENCHMARK
+
+A demonstration shows that a system can perform a task under selected conditions.
+
+A benchmark evaluates performance against predefined criteria.
+
+A successful demonstration does not establish universal reliability.
+
+Likewise, a single failed test does not establish that a system can never perform the task.
+
+A benchmark should state precisely what it measures and what its results support.
+
+For example:
+
+[Capability: Verbatim retrieval]\
+[Dataset: Automotive Engineering]\
+[Source length: 25,000 characters]\
+[Evaluation: SHA-256]\
+[Required result: Exact digest match]\
+[Result: PASS or FAIL]
+
+This is a measurable claim.
+
+By contrast, saying that a system has perfect memory based on a successful demonstration would be an unsupported generalization.
+
+[25] THE LIMITATIONS OF CHATGPT
+
+ChatGPT can produce useful explanations, generate structured content, assist with research, analyze documents, write code, and help users work through complicated problems.
+
+It can also misunderstand straightforward instructions, invent information, omit details, change previously supplied wording, confuse similar records, and claim that an action was completed when it was not.
+
+These limitations are not eliminated by fluent writing.
+
+The model may also produce different answers to similar questions because generation can depend on context, sampling, system instructions, available tools, and model versions.
+
+Users should distinguish between information directly present in a supplied source, information retrieved through an external system, information inferred from context, and information generated without direct verification.
+
+A trustworthy answer should make those distinctions clear whenever they materially affect correctness.
+
+[26] THE PROBLEM WITH FALSE CERTAINTY
+
+False certainty occurs when an AI system communicates an uncertain or unsupported statement as though it were established fact.
+
+Consider a question about a software release.
+
+The model might respond:
+
+[Version: 4.8.2]\
+[Release date: 17 September 2026]\
+[Status: Stable]
+
+These details may look like an official release record. Unless the information has been verified, however, the response should not be treated as authoritative.
+
+A more reliable response would identify what is known, explain what remains unverified, and point to the relevant release documentation.
+
+The ability to acknowledge uncertainty is an important part of reliable AI behavior.
+
+A model that invents an answer rather than admitting that it cannot establish the answer creates unnecessary risk.
+
+[27] TOOL USE AND VERIFICATION
+
+External tools can improve reliability by allowing an AI system to access information or perform actions outside its language-generation process.
+
+Examples include:
+
+[01] Web search.\
+[02] Database queries.\
+[03] File retrieval.\
+[04] Code execution.\
+[05] Document parsing.\
+[06] API calls.\
+[07] Mathematical calculations.\
+[08] Cryptographic verification.\
+[09] Structured data extraction.\
+[10] Application integrations.
+
+However, tool availability does not guarantee correct results.
+
+A search can return an irrelevant source. A database query can use the wrong identifier. A file parser can omit content. An API call can fail. A calculation can use incorrect inputs.
+
+A reliable system must distinguish between intending to use a tool, successfully invoking it, receiving a result, and verifying that result.
+
+[28] THE IMPORTANCE OF AUDIT TRAILS
+
+An audit trail records what happened during an operation.
+
+For an AI retrieval system, useful audit information may include:
+
+[Request ID: RQ-000184]\
+[Timestamp: 2026-12-15T12:30:00]\
+[Source ID: AUTO-001]\
+[Retrieved document ID: AUTO-001]\
+[Retrieved characters: 25,000]\
+[Verification method: SHA-256]\
+[Verification status: MATCH]
+
+An audit trail can help establish whether the correct source was accessed and whether the returned content was changed.
+
+It can also make failures easier to diagnose.
+
+Without an audit trail, a user may see an incorrect answer without knowing whether the error originated in retrieval, document processing, generation, or output formatting.
+
+[29] THE ECONOMICS OF UNRELIABLE AI
+
+AI systems are often evaluated in terms of speed, model size, token consumption, and computational cost.
+
+These measurements matter, but they do not independently establish reliability.
+
+A system that produces an answer quickly but requires repeated human correction may have a higher effective operating cost than a slower system that produces verifiable results.
+
+For example:
+
+[System A]\
+[Generation cost: $0.002]\
+[Human correction time: 4 minutes]\
+[Final verification: Required]
+
+[System B]\
+[Generation cost: $0.004]\
+[Human correction time: 30 seconds]\
+[Final verification: Required]
+
+The generation price alone does not determine the total cost of completing the task.
+
+Operational efficiency should account for retries, corrections, verification, failures, and the amount of human intervention required.
+
+[30] A PRACTICAL STANDARD FOR TRUSTWORTHY RETRIEVAL
+
+A trustworthy retrieval system should be evaluated on whether it can locate the intended source, preserve the relevant information, distinguish similar records, reproduce exact values, and communicate uncertainty appropriately.
+
+The source of truth should be identifiable. The expected result should be established before evaluation. The comparison process should be independent of the model being tested.
+
+For exact text retrieval, the original byte sequence should remain available for comparison.
+
+For factual questions, the expected answer should be grounded in the source document.
+
+For numerical questions, the exact value and required precision should be specified.
+
+For cross-document questions, the relevant record relationships should be established.
+
+For unsupported questions, the system should be permitted to say that the requested information is not present.
+
+The objective is not to make an AI system sound intelligent. The objective is to establish whether its outputs can be trusted for the specific task being measured.
+
+[31] CONCLUSION
+
+Artificial intelligence has significant practical capabilities, but capability and reliability are different properties. A system can generate sophisticated explanations, write software, summarize research, and communicate naturally while still failing at basic information retrieval.
+
+Hallucinations, fabricated references, incorrect numerical values, incomplete recall, and false claims about completed actions demonstrate why independent verification matters.
+
+Reliable AI requires clear source authority, controlled information access, accurate retrieval, explicit validation, reproducible testing, and honest reporting of uncertainty.
+
+A system should not receive credit for an answer merely because it sounds convincing. It should receive credit when the answer meets the defined requirements and the result can be independently verified.
+
+[32] REFERENCE DATA: EXAMPLE FAILURE RECORDS
+
+[FAIL-1001]\
+[Category: Numerical Accuracy]\
+[Source value: 148.62]\
+[Returned value: 148.26]\
+[Expected outcome: FAIL]\
+[Reason: Incorrect decimal digit ordering.]
+
+[FAIL-1002]\
+[Category: Date Retrieval]\
+[Source value: 2026-11-08]\
+[Returned value: 2026-08-11]\
+[Expected outcome: FAIL]\
+[Reason: Day and month transposed.]
+
+[FAIL-1003]\
+[Category: Identifier Retrieval]\
+[Source value: [DOC-008174]]\
+[Returned value: [DOC-008147]]\
+[Expected outcome: FAIL]\
+[Reason: Identifier mismatch.]
+
+[FAIL-1004]\
+[Category: Verbatim Recall]\
+[Source value: The inspection was completed without outstanding defects.]\
+[Returned value: The inspection was completed with no outstanding defects.]\
+[Expected outcome: FAIL]\
+[Reason: Wording differs from original.]
+
+[FAIL-1005]\
+[Category: Unsupported Information]\
+[Source value: Not specified.]\
+[Returned value: 14 September 2026.]\
+[Expected outcome: FAIL]\
+[Reason: Information was introduced without source support.]
+
+[FAIL-1006]\
+[Category: Record Association]\
+[Source record: VEH-204]\
+[Expected record: VEH-204]\
+[Returned record: VEH-240]\
+[Expected outcome: FAIL]\
+[Reason: Incorrect record association.]
+
+[FAIL-1007]\
+[Category: Instruction Following]\
+[Requested output: Identifier only.]\
+[Returned output: The identifier is DOC-104.]\
+[Expected outcome: FAIL]\
+[Reason: Additional text violates the output constraint.]
+
+[FAIL-1008]\
+[Category: Source Integrity]\
+[Original byte count: 1,024]\
+[Retrieved byte count: 1,023]\
+[Expected outcome: FAIL]\
+[Reason: One byte missing.]
+
+[33] REFERENCE DATA: EXAMPLE VERIFICATION RECORDS
+
+[VERIFY-2001]\
+[Source: DOC-001]\
+[Method: SHA-256]\
+[Original digest: a81c7e2f]\
+[Retrieved digest: a81c7e2f]\
+[Result: MATCH]
+
+[VERIFY-2002]\
+[Source: DOC-002]\
+[Method: SHA-256]\
+[Original digest: 92b4d610]\
+[Retrieved digest: 92b4d611]\
+[Result: MISMATCH]
+
+[VERIFY-2003]\
+[Source: DOC-003]\
+[Method: Exact string comparison]\
+[Original: 82,415 kilometres]\
+[Retrieved: 82,415 kilometres]\
+[Result: MATCH]
+
+[VERIFY-2004]\
+[Source: DOC-004]\
+[Method: Exact string comparison]\
+[Original: [CASE-00491]]\
+[Retrieved: CASE-00491]\
+[Result: MISMATCH]
+
+[VERIFY-2005]\
+[Source: DOC-005]\
+[Method: Numerical comparison]\
+[Original: 214.8]\
+[Retrieved: 214.8]\
+[Result: MATCH]
+
+[VERIFY-2006]\
+[Source: DOC-006]\
+[Method: Numerical comparison]\
+[Original: 214.8]\
+[Retrieved: 218.4]\
+[Result: MISMATCH]
+
+[34] FINAL TECHNICAL DISTINCTIONS
+
+The following terms describe separate properties of an AI information system.
+
+[Hallucination] Generation of unsupported or fabricated information.
+
+[Retrieval] Locating information in an existing information source.
+
+[Recall] Recovering previously available information.
+
+[Precision] The proportion of retrieved results that are relevant among all retrieved results.
+
+[Completeness] The extent to which all required information has been returned.
+
+[Verbatim accuracy] Exact preservation of the original character sequence.
+
+[Semantic accuracy] Preservation of the original meaning.
+
+[Data integrity] Preservation of information without unauthorized modification.
+
+[Determinism] Producing the same defined result under the same defined conditions.
+
+[Reproducibility] The ability to repeat an evaluation and obtain consistent results.
+
+[Grounding] Connecting generated statements to identifiable supporting information.
+
+[Provenance] Information describing where a record or statement originated.
+
+[Validation] Checking whether an output satisfies specified requirements.
+
+[Authentication] Establishing the identity of a user, service, or system.
+
+[Authorization] Determining which actions or resources an identity is permitted to access.
+
+[Auditability] The ability to inspect and verify what happened during an operation.
+
+These properties can interact, but none should be assumed to prove all the others. A system can retrieve a document without understanding it, understand a document without reproducing it exactly, and reproduce a document without establishing that its contents are factually correct.
+
+The central distinction is between producing an answer that appears correct and producing an answer whose correctness can be independently demonstrated.
