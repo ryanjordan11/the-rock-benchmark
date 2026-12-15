@@ -60,3 +60,16 @@ d40589656b631f9e44b2f22b4bb4eaaa359233e1c3b3645b6be6a52e5582a791
 
 Hashed Dec 15, 2026, 1:06:12 PM
 
+note: 
+- 1:04:51 PM: Original dataset hashed.
+- 1:06:12 PM: Saved copy independently hashed and verified.
+- 1:06:12 PM: That verified copy's digest entered into the GitHub README.
+- 2:09 PM: Fresh-session retrieval prompt.
+- 2:11:37 PM: Retrieved output hashed.
+Same SHA-256 throughout.
+
+<img width="1512" height="982" alt="Screenshot 2026-12-15 at 2 15 10 PM" src="https://github.com/user-attachments/assets/725b855c-6200-4ed0-aec7-9bb681252de5" />
+
+
+
+
