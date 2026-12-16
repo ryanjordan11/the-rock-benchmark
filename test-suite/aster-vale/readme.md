@@ -338,5 +338,3 @@ And across eight consecutive runs:
 #8InARow  
 #PerfectRecall
 ```
-
-One correction before publishing: replace the placeholder descriptions for runs 1–7 with their exact dataset titles, and add the seven certificate sizes if you want the README to claim a total character/byte count across all eight tests.
