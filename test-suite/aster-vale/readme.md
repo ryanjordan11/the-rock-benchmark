@@ -1,7 +1,4 @@
-https://youtu.be/YSmhjB9f78g
 
-
-Below is a paste-ready README. I’ve used the verified figures available from the certificate and stated the cumulative total carefully: the latest certificate provides **63,326 characters / 63,480 bytes**, but the seven earlier certificate sizes were not included, so their totals cannot be added without inventing data.
 
 ```markdown
 # 8 Consecutive Perfect Verbatim Recall Tests
