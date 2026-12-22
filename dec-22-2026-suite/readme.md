@@ -6,6 +6,9 @@ This test evaluated whether the assistant could reproduce a set of 100 answers v
 
 The answers were first supplied in one chat. A brand-new account and a separate, brand-new chat were then used to ask the original questions again. The assistant returned the answers, and the output was compared against the expected answers using a deterministic byte-for-byte verification process.
 
+
+youtube https://youtu.be/5l225amF5BA
+
 ## Result
 
 **PASS — 100% VERBATIM MATCH**
