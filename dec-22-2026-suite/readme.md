@@ -58,7 +58,7 @@ The Rock Benchmark certified that the test was executed and evaluated according 
 
 Evidence and certificate validation:
 
-<https://rockbench.vercel.app>
+<https://rockbench.dev>
 
 ## Final Result
 
