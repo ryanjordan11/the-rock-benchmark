@@ -1,0 +1,3 @@
+OK, I just went through and did this long, mem eval, and you're gonna see the file and it's gonna look quite messy because I literally just copied the entire thread. It has the times, it has like where my save button is on my system, it has like the search things that happened and how it recalled and retrieved it. It's messy, but I checked all of it myself. No LLM judge, and I had a perfect score. That's all I'm gonna say. You go check it yourself. I got the data set, the parquet off hugging face, and the links below
+
+https://huggingface.co/datasets/xiaoyuanliu/longmemeval-s/viewer/default/train
