@@ -2,6 +2,8 @@
 # https://www.ubiquitousai.dev/
 # Watch the Final 10M+ Recall Run https://youtu.be/oUgb45l3Koc?si=haCoqp4L6wo9dndl
 
+Live Cryptographic Fingerprints SHA-256 4c5c0db1d26610115762220df94a7a3586787d70d8a69df3a1a87ce84737c1b0
+
 # See the new Rock Bench @ https://rockbench.dev/
 
 
