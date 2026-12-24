@@ -1,0 +1,23 @@
+#  Table of contents evidence-stack
+
+1. 10-million-results
+https://github.com/ryanjordan11/the-rock-benchmark/tree/bd157b49c47dcd4532b6e25b12e1149d9fb52765/10-million-results
+- 100 % Pass
+- Contains the output, the prompt, the provider log, the certificates, the hash, and the link to the video on YouTube
+- Contains the final run before reaching 10,088,169 characters.
+- Each run: 36,953 characters.
+- Total: 273 runs.
+- Independently verified and reproducible.
+- SHA-256: 4c5c0db1d26610115762220df94a7a3586787d70d8a69df3a1a87ce84737c1b0
+- contains the output, the prompt, the provider log, and the certificates, and the hash, and the link to the video on YouTube
+
+------
+
+2. 5_by_5_suite 
+https://github.com/ryanjordan11/the-rock-benchmark/blob/bd157b49c47dcd4532b6e25b12e1149d9fb52765/5_by_5_suite/Ubiquitous_x5f_Live_x5f_Test_x5f_Report_x5f_2026-10-22.pdf
+- Live Adversarial Test Report
+- Ubiquitous: Zero Hallucination Patient Record Assistant
+- 100 % pass 
+- 9 out of 9
+
+
