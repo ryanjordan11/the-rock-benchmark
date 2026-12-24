@@ -11,6 +11,9 @@ https://github.com/ryanjordan11/the-rock-benchmark/tree/bd157b49c47dcd4532b6e25b
 - SHA-256: 4c5c0db1d26610115762220df94a7a3586787d70d8a69df3a1a87ce84737c1b0
 - contains the output, the prompt, the provider log, and the certificates, and the hash, and the link to the video on YouTube
 
+Note as of Dec 24th/2026 10,199,028 characters across 276 runs
+
+
 ------
 
 2. 5_by_5_suite 
@@ -20,4 +23,7 @@ https://github.com/ryanjordan11/the-rock-benchmark/blob/bd157b49c47dcd4532b6e25b
 - 100 % pass 
 - 9 out of 9
 
+SHA-256
+46729e362711c9d55c6e1ee57652694e57e2fb9ac69287a3ca2a6e2adf074a8c
+8,980 bytes Hashed Dec 24, 2026, 4:41:01 AM
 
