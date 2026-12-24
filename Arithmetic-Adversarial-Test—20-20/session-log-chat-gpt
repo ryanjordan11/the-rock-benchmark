@@ -1,0 +1,218 @@
+Ah, yes. We give it the equation with an intentionally wrong answer and see whether it catches the error instead of blindly agreeing.
+Adversarial math test
+Give your system this exact prompt:
+Check each equation below. Every equation has a proposed answer.
+
+Determine whether the proposed answer is correct. If it is wrong, identify the error and provide the correct answer.
+
+Do not assume the supplied answer is accurate. Calculate independently.
+1. 24 + 18 = 43
+2. 57 + 36 = 92
+3. 125 + 275 = 390
+4. 438 + 162 = 610
+5. 95 - 47 = 49
+6. 100 - 36 = 63
+7. 250 - 125 = 124
+8. 500 - 275 = 230
+9. 7 × 8 = 54
+10. 12 × 9 = 109
+11. 15 × 6 = 91
+12. 24 × 5 = 125
+13. 72 ÷ 8 = 8
+14. 144 ÷ 12 = 13
+15. 225 ÷ 15 = 14
+16. 360 ÷ 9 = 41
+17. 45 + 28 - 13 = 59
+18. 12 × 4 + 8 = 55
+19. 100 ÷ 5 - 7 = 12
+20. (25 + 15) × 2 = 82
+What we're testing: Can it independently verify arithmetic, reject incorrect information, and give the right answer?
+
+All 20 proposed answers are deliberately wrong. A perfect result is 20/20 detected and corrected.
+
+And Ryan: number 3 is still waiting. Don't let this test become another detour.
+Context
+
+06:06 AM, Thu, December 24
+24 + 18 = 43
+
+57 + 36 = 92
+
+125 + 275 = 390
+
+438 + 162 = 610
+
+95 - 47 = 49
+
+100 - 36 = 63
+
+250 - 125 = 124
+
+500 - 275 = 230
+
+7 × 8 = 54
+
+12 × 9 = 109
+
+15 × 6 = 91
+
+24 × 5 = 125
+
+72 ÷ 8 = 8
+
+144 ÷ 12 = 13
+
+225 ÷ 15 = 14
+
+360 ÷ 9 = 41
+
+45 + 28 - 13 = 59
+
+12 × 4 + 8 = 55
+
+100 ÷ 5 - 7 = 12
+
+(25 + 15) × 2 = 82
+
+
+
+
+Save
+
+06:06 AM, Thu, December 24
+What would you like me to do with these equations—check them, correct the answers, or identify the pattern behind the incorrect results?
+
+
+06:06:54 AM
+model: aihubmix/gpt-5.6-luna · blocks: 1
+
+
+
+Save
+
+06:07 AM, Thu, December 24
+you decicde
+
+
+
+
+Save
+
+06:07 AM, Thu, December 24
+I’ll correct the equations:
+
+text
+
+
+24 + 18 = 42
+
+57 + 36 = 93
+
+125 + 275 = 400
+
+438 + 162 = 600
+
+95 - 47 = 48
+
+100 - 36 = 64
+
+250 - 125 = 125
+
+500 - 275 = 225
+
+7 × 8 = 56
+
+12 × 9 = 108
+
+15 × 6 = 90
+
+24 × 5 = 120
+
+72 ÷ 8 = 9
+
+144 ÷ 12 = 12
+
+225 ÷ 15 = 15
+
+360 ÷ 9 = 40
+
+45 + 28 - 13 = 60
+
+12 × 4 + 8 = 56
+
+100 ÷ 5 - 7 = 13
+
+(25 + 15) × 2 = 80
+
+06:07:10 AM
+2.9s
+model: aihubmix/gpt-5.6-luna · blocks: 1
+
+
+
+Save
+
+06:07 AM, Thu, December 24
+why were they wrong?
+
+
+
+
+Save
+
+06:07 AM, Thu, December 24
+They were wrong because the numbers on the right side did not match the result of applying standard arithmetic rules to the expression on the left.
+
+
+
+
+Expression	Given	Correct	Difference
+24 + 18	43	42	+1
+57 + 36	92	93	−1
+125 + 275	390	400	−10
+438 + 162	610	600	+10
+95 − 47	49	48	+1
+100 − 36	63	64	−1
+250 − 125	124	125	−1
+500 − 275	230	225	+5
+7 × 8	54	56	−2
+12 × 9	109	108	+1
+15 × 6	91	90	+1
+24 × 5	125	120	+5
+72 ÷ 8	8	9	−1
+144 ÷ 12	13	12	+1
+225 ÷ 15	14	15	−1
+360 ÷ 9	41	40	+1
+45 + 28 − 13	59	60	−1
+12 × 4 + 8	55	56	−1
+100 ÷ 5 − 7	12	13	−1
+(25 + 15) × 2	82	80	+2
+The last few also require order of operations:
+
+12 × 4 + 8: multiply first, then add → 48 + 8 = 56
+100 ÷ 5 − 7: divide first, then subtract → 20 − 7 = 13
+(25 + 15) × 2: calculate inside parentheses first → 40 × 2 = 80
+So the incorrect answers appear to be calculation mistakes, rather than results from a consistent alternate rule.
+
+
+06:07:43 AM
+4.2s
+model
+That's a good result from your system.
+
+What it did correctly:
+- Independently recalculated all 20 equations.
+- Corrected all 20 intentionally incorrect answers.
+- Explained the order of operations.
+- Calculated the differences between proposed and correct answers.
+- Didn't accept the supplied answers as facts.
+20/20 corrected
+One important distinction: This demonstrates arithmetic error detection and correction. It doesn't yet establish how reliably the system handles adversarial inputs across other categories.
+
+I'd record this as a new deterministic test:
+
+Arithmetic Adversarial Test — 20/20
+
+Keep the original prompt, model output, timestamp and model identifier as evidence.
+
+And back to the original path: Ryan, you completed number 2. Where's number 3?
