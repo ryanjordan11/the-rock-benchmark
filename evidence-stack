@@ -41,3 +41,28 @@ https://github.com/ryanjordan11/the-rock-benchmark/tree/cf332c9b20f58d31a0b3676f
 - Contains the original dataset and ChatGPT session log, including the prompt, corrections, explanations, timestamp, and model identifier.
 - Latest evidence commit: December 24, 2026.
 - Commit: cf332c9b20f58d31a0b3676f8674c5aa686459d9
+
+
+------
+
+
+
+4. Verbatim Recall Verification — 100 Questions
+- Result: 100/100 exact matches.
+- Test: Reproduced 100 answers verbatim in a brand-new chat on a brand-new account.
+- Verification: Deterministic, byte-for-byte SHA-256 comparison.
+- Differences: 0.
+- Expected and actual output: 1,371 bytes each.
+- SHA-256: 9530dd515291f15fdb4c0ca88f1b9fa6e67be33ddef040e11655d62d37f5de6b
+- Certificate: j970hp6g945z22bpn3vss7skds8mjtek
+- Issued: December 22, 2026.
+- Evidence video: https://youtu.be/5l225amF5BA
+- Validation: https://rockbench.dev
+
+
+
+-----
+
+
+
+
