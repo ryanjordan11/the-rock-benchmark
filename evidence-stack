@@ -27,3 +27,17 @@ SHA-256
 46729e362711c9d55c6e1ee57652694e57e2fb9ac69287a3ca2a6e2adf074a8c
 8,980 bytes Hashed Dec 24, 2026, 4:41:01 AM
 
+
+-------
+
+
+3. Arithmetic-Adversarial-Test—20-20
+
+https://github.com/ryanjordan11/the-rock-benchmark/tree/cf332c9b20f58d31a0b3676f8674c5aa686459d9/Arithmetic-Adversarial-Test%E2%80%9420-20
+- Arithmetic Adversarial Test — 20 equations.
+- 20/20 intentionally incorrect proposed answers detected and corrected.
+- Tests independent calculation rather than accepting supplied answers as accurate.
+- Covers addition, subtraction, multiplication, division, and order of operations.
+- Contains the original dataset and ChatGPT session log, including the prompt, corrections, explanations, timestamp, and model identifier.
+- Latest evidence commit: December 24, 2026.
+- Commit: cf332c9b20f58d31a0b3676f8674c5aa686459d9
