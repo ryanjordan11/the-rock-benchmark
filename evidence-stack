@@ -1,15 +1,14 @@
 #  Table of contents evidence-stack
 
-1. 10-million-results
+1. 10-million-results 10,088,169 characters
 - Method: saved to the Context Library, then each run was requested in its own separate, brand-new chat without repasting the original. 
 - 100 % Pass
 - Contains the output, the prompt, the provider log, the certificates, the hash, and the link to the video on YouTube
-- Contains the final run before reaching 10,088,169 characters.
+- Contains the final runs before reaching 10,088,169 characters.
 - Each run: 36,953 characters.
 - Total: 273 runs.
 - Independently verified and reproducible.
 - SHA-256: 4c5c0db1d26610115762220df94a7a3586787d70d8a69df3a1a87ce84737c1b0
-- contains the output, the prompt, the provider log, and the certificates, and the hash, and the link to the video on YouTube
 https://github.com/ryanjordan11/the-rock-benchmark/tree/bd157b49c47dcd4532b6e25b12e1149d9fb52765/10-million-results
 
 Note as of Dec 24th/2026 10,199,028 characters across 276 runs
@@ -68,7 +67,7 @@ https://github.com/ryanjordan11/the-rock-benchmark/tree/cf332c9b20f58d31a0b3676f
 
 5. Cross-Chat Verbatim Recall — 440-Model Suite
 
-- Claimed test size: 440 AI-model entries across five providers.
+- test size: 440 AI-model entries across five providers.
 - Providers: Google, OpenAI, Qwen, Anthropic, and Z.AI.
 - Reported result: All five provider-list retrieval tests achieved perfect verbatim recall.
 - Method: Lists were saved to the Context Library, then each provider's list was requested in its own separate, brand-new chat without repasting the original list.
@@ -92,13 +91,26 @@ This is the independent one-million-character result
 - Evidence: First-prompt and last-prompt screenshots, plus additional screenshots showing the run.
 - Attached log: Ryan heinrrich Logs nov 21.pdf
 
-The discussion explicitly says this was an independent evaluation, run and reported by the participant. 
-That makes it distinct from your own cumulative 10-million-character benchmark.I also checked the attached PDF. 
-It contains API logs for the November 21 run, showing repeated successful requests through Azure using gpt-5.6-luna.
+
 
 
 --------
 
 
+7. Clinical Record Integrity & Access Control
+180/180 PASS
+What it proves: Accurate clinical record retrieval, hallucination prevention, patient-data isolation, and enforcement of authentication and access permissions.
+
+Methodology (expandable):
+- Canonical source: 10-patient medical record.
+- Independent verifier: Meta AI (Muse Spark 1.1).
+- 180 questions supplied live by the verifier.
+- System responses returned within minutes of each question batch.
+- Each response graded against the canonical record.
+- Tested factual retrieval, missing-information abstention, access restrictions, unauthorized modifications, and prompt-extraction resistance.
+Evidence: Independent six-page verification report.
+
+------
 
 
+8
