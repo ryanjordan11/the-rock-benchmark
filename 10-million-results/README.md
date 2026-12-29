@@ -22,7 +22,7 @@ Paste in this prompt:
 
 Then copy your result
 
-Go to the benchmark deterministic tool checker here https://therockbench.vercel.app/deterministic-tool.html
+Go to the benchmark deterministic tool checker here https://rockbench.dev
 
 Paste it in on the right column
 
