@@ -7,6 +7,14 @@ c3115908fe6712053c6b4966496bff9618330fda424aaf291b10e666ceccde8b
 
 Hashed Dec 15, 2026, 12:30:01 PM
 
+Perfect verbatim - the exact char for char byte for byte dataset was provided verbatim
+https://github.com/ryanjordan11/the-rock-benchmark/blob/423138c330bf9ab51bd0cb642f145af8b900b236/test-suite/medical-data-set-rockbench-certificate-j97fdm5ye13pv0vvc68fq0tgqh8n38tt.pdf
+
+prompt: 
+
+provide block Medical nutrition focuses
+verbatim
+
 ------
 
 automotive
